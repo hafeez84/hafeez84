@@ -4,16 +4,18 @@
 
 # Hi, I'm Hafizullah 👋
 
-I'm a **software engineer** based in Brussels with 7+ years of experience in backend and full-stack work, most of it at [Yields.io](https://www.yields.io/), a fintech whose platform is used by banks such as HSBC, Westpac and BNP Paribas. I'm the primary owner of most of the Yields backend, and outside work I build my own products end to end, from the database to the mobile app.
+I'm a **software engineer** based in Brussels with 7+ years of experience in backend and full-stack work, most of it at [Yields.io](https://www.yields.io/), a fintech whose platform is used by banks such as HSBC, Westpac and BNP Paribas. I'm the primary owner of most of the Yields backend, and outside work I build my own products end to end, from the database to the mobile app, AI-native and spec-first with Claude Code and GitHub Spec Kit.
 
 ## 🔭 What I'm working on
 
 - **Yields.io backend:** event-sourced Scala services (Akka/Pekko, Cats Effect, CQRS, DDD), the authorization service and the Spark compute unit. Led three production migrations: Akka → Apache Pekko, Kubernetes volumes → S3-compatible storage, and retiring Kafka-based messaging
-- **[Sahada](https://sahada.app):** a mobile app for pickup *halı saha* football in Türkiye: find a match near you, take a seat, meet people and keep playing together. Expo (React Native) app on a Supabase backend (Postgres with row-level security, RPC functions and phone OTP sign-in)
+- **[Sahada](https://sahada.app):** a mobile app for pickup *halı saha* football in Türkiye: find a match near you, take a seat, meet people and keep playing together. Expo (React Native) app on a Supabase backend (Postgres with row-level security, RPC functions and phone OTP sign-in), with pgTAP tests at the database layer. [Code →](https://github.com/hafeez84/sahada)
+- **[Dilim AI](https://github.com/hafeez84/dilim-ai):** an AI dietitian app for Türkiye: a personal calorie plan, portion advice from a photo of the plate, a weekly Turkish menu and one dietitian persona that knows each user. Built spec-first with GitHub Spec Kit (a constitution, 13 user stories, 167 tasks), on Expo and Supabase, with an evaluation harness that compares Claude models on accuracy, safety and cost
+- **[AI Job Search Agent](https://github.com/hafeez84/ai-job-search-agent):** a job-search agent for Claude Code, built on the open-source ai-job-search framework. It reads careers pages, scores each opening against my profile, tailors a CV to each posting and applies from my own Firefox through a zero-dependency WebDriver BiDi driver I wrote, with one portal for eleven job boards via Apify
 - **Momentum rotation strategy:** a Python research and live-signal pipeline that holds the top 3 US and European ETFs and stocks by 6-month rate of change, rebalanced every two weeks, with a 20% stop-loss and a deceleration filter. Backtests use point-in-time index membership with look-ahead checks; a scheduled job sends buy, sell and stop-loss alerts over Telegram, and a quarterly LLM review suggests new candidates
 - **[Qtickers](https://qtickers.com):** a live automated crypto trading platform (Scala backend with Akka HTTP, Flutter app)
 
-Sahada, the rotation strategy and my Yields.io work live in private repositories; the public ones here are mostly earlier projects.
+Sahada, Dilim AI and AI Job Search Agent are public; the rotation strategy and my Yields.io work stay private.
 
 ## 🛠️ Tech I work with
 
@@ -31,7 +33,7 @@ Sahada, the rotation strategy and my Yields.io work live in private repositories
 
 **Testing:** ![ScalaCheck](https://img.shields.io/badge/-ScalaCheck-DC322F) ![Testcontainers](https://img.shields.io/badge/-Testcontainers-291A3F) ![pytest](https://img.shields.io/badge/-pytest-0A9EDC?logo=pytest&logoColor=white) ![Selenium](https://img.shields.io/badge/-Selenium-43B02A?logo=selenium&logoColor=white)
 
-**Tools & AI:** ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?logo=claude&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white) ![Telegram Bot API](https://img.shields.io/badge/-Telegram%20Bot%20API-26A5E4?logo=telegram&logoColor=white)
+**Tools & AI:** ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white) ![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?logo=claude&logoColor=white) ![Spec Kit](https://img.shields.io/badge/-Spec%20Kit-24292F?logo=github&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white) ![Telegram Bot API](https://img.shields.io/badge/-Telegram%20Bot%20API-26A5E4?logo=telegram&logoColor=white)
 
 ## 💬 Recommendations
 
