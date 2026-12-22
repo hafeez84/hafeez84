@@ -2,7 +2,7 @@
   <img src="office.webp" alt="Hafizullah at work in the office" />
 </p>
 
-# Hi, I'm Hafizullah 👋
+# Hi, I'm Hafiz 👋
 
 I'm a **software engineer** based in Brussels with 7+ years of experience in backend and full-stack work, most of it at [Yields.io](https://www.yields.io/), a fintech whose platform is used by banks such as HSBC, Westpac and BNP Paribas. I'm the primary owner of most of the Yields backend, and outside work I build my own products end to end, from the database to the mobile app, AI-native and spec-first with Claude Code and GitHub Spec Kit.
 
@@ -41,6 +41,6 @@ Recommended on LinkedIn by co-founders of Yields.io and Sport Compass and by my 
 
 ## 📫 Get in touch
 
-- 👔 [LinkedIn](https://www.linkedin.com/in/hafizullahqasemi)
+- 👔 [LinkedIn](https://www.linkedin.com/in/hafizullah-qasemi)
 - 🌐 [hafeez84.github.io](https://hafeez84.github.io/)
 - 📧 h.qasemy@gmail.com
